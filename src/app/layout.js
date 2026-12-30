@@ -58,7 +58,7 @@ const jsonLd = {
       "url": "https://map2close.com",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://map2close.com/images/logo.png"
+        "url": "https://map2close.com/logo-black.png"
       },
       "description": "Map2Close builds revenue systems for B2B sales teams - embedding inside organizations to standardize execution and close deals at scale.",
       "sameAs": [
